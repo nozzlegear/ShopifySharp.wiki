@@ -1,5 +1,9 @@
 # Custom Collections
 
+> [!WARNING]
+> All public Shopify apps (i.e. those published on the Shopify App Store) are [required to switch over to using the GraphQL product API by February 1st](https://shopify.dev/docs/apps/build/graphql/migrate/new-product-model). All custom apps are required to switch by April 1st.
+> [Go here for a migration guide on using ShopifySharp's **GraphService** to query and mutate Shopify's GraphQL API.](../GraphQL)
+
 A custom collection is a grouping of products that a shop owner can create to make their shops easier to browse. A shop owner creates a custom collection and then selects the products that will go into it.
 
 ### Creating a custom collection
