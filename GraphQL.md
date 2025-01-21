@@ -29,7 +29,7 @@ YOUR_PROJECT_DIRECTORY
 
 Finally, depending on your IDE, you may need to install a GraphQL plugin. If necessary, configure the plugin to find the **graphql.config.yml** file you downloaded from this repository. Once you've got the plugin installed and configured, you should find that you now have full intellisense and autocomplete for all of your Shopify GraphQL queries/mutations written with ShopifySharp. You can confirm this by instantiating a new `ShopifySharp.GraphRequest` and then typing a GraphQL query in the `Query` property:
 
-![JetBrains Rider showing intellisense and autocomplete for Shopify GraphQL queries with ShopifySharp](./images/rider-with-graphql-intellisense.webm)
+![JetBrains Rider showing intellisense and autocomplete for Shopify GraphQL queries with ShopifySharp](./images/rider-with-graphql-intellisense.webp)
 
 ## Writing a query or mutation
 
