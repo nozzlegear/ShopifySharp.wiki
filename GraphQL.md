@@ -6,7 +6,7 @@ Shopify's GraphQL API is fully supported in ShopifySharp via the `GraphService` 
 
 Before you start using the GraphService, you may want to take a moment to configure your IDE for a better GraphQL developer experience. Specifically, check if your IDE supports [.NET's `StringSyntax` attribute](https://steven-giesel.com/blogPost/d2b2fc18-ca4c-4879-b87f-a1d36f435805?utm_source=shopifysharp), which ShopifySharp uses to automatically add GraphQL syntax highlighting when you write graph queries in the `GraphRequest.Query` string property:
 
-![The StringSyntax attribute adding GraphQL syntax highlighting to a GraphQL string in Rider](./images/graphql-query-in-rider.png)
+![The StringSyntax attribute adding GraphQL syntax highlighting to a GraphQL string in Rider](./images/graphql-query-in-rider.webp)
 
 If you're using Rider, Visual Studio or Visual Studio Code, the `StringSyntax` feature *should* be supported by default
 
