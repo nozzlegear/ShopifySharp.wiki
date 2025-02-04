@@ -146,7 +146,7 @@ Using ShopifySharp's pre-generated types, you only need to define a top-level co
 ```cs
 public record ListProductsResult
 {
-    public required ShopifySharp.GraphQL.Products Products { get; set; } = [];
+    public required ShopifySharp.GraphQL.ProductConnection Products { get; set; } = [];
 }
 ```
 
