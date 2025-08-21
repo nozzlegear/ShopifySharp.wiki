@@ -13,7 +13,7 @@ If you're using Rider, Visual Studio or Visual Studio Code, the `StringSyntax` f
 > [!NOTE]
 > The `StringSyntax` feature is only available for projects that target .NET 6 or newer.
 
-Next, you'll want to download the [graphql.schema.json](https://github.com/nozzlegear/ShopifySharp/blob/master/graphql.schema.json) and [graphql.config.yml](https://github.com/nozzlegear/ShopifySharp/blob/master/graphql.config.yml) files from this repository. Place those two files in your project's root directory.
+Next, you'll want to download the latest [graphql.schema.json](https://github.com/nozzlegear/ShopifySharp/blob/master/graphql.schema.json) and [graphql.config.yml](https://github.com/nozzlegear/ShopifySharp/blob/master/graphql.config.yml) files from this repository. Place those two files in your project's root directory.
 
 ```
 YOUR_PROJECT_DIRECTORY
